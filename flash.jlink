@@ -1,0 +1,5 @@
+r
+loadfile out\player.hex
+r
+g
+exit
